@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101124"><title>AI Creator Studio</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">✦</span><div><b>AI Creator Studio</b><small>Imagine · Create · Share</small></div></div><span class="status"><i></i> Starter mode</span></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h1>Turn your ideas<br><em>into stories.</em></h1><p class="sub">Plan scenes, prepare image prompts and build a voiceover script in one place.</p></section>
+<nav class="tabs"><button class="tab active" data-tab="story">Story studio</button><button class="tab" data-tab="image">Image prompts</button><button class="tab" data-tab="video">Video planner</button><button class="tab" data-tab="voice">Voiceover</button></nav>
+<section id="story" class="panel active">
+<div class="panel-head"><div><p class="eyebrow">01 / STORY TO SCENES</p><h2>Start with your story</h2></div><span class="pill">Available now</span></div>
+<label for="storyInput">Paste your story</label><textarea id="storyInput" rows="7" placeholder="Example: One sunny morning, a little ant started collecting food for the rainy season..."></textarea>
+<div class="actions"><button class="primary" id="makeScenes">Create scenes</button><button class="secondary" id="clearStory">Clear</button></div>
+<div id="sceneOutput" class="output empty">Your scene breakdown will appear here.</div>
+</section>
+<section id="image" class="panel">
+<div class="panel-head"><div><p class="eyebrow">02 / IMAGE PROMPTS</p><h2>Prepare an image prompt</h2></div><span class="pill muted">AI connection pending</span></div>
+<label for="imageIdea">Describe the image</label><textarea id="imageIdea" rows="4" placeholder="A cute little ant carrying a grain of wheat in a colourful forest..."></textarea>
+<label for="imageStyle">Style</label><select id="imageStyle"><option>3D cartoon animation</option><option>Storybook illustration</option><option>Realistic cinematic</option><option>Watercolour</option></select>
+<button class="primary" id="makeImagePrompt">Build prompt</button><div id="imageOutput" class="output empty">Your ready-to-use image prompt will appear here.</div>
+</section>
+<section id="video" class="panel">
+<div class="panel-head"><div><p class="eyebrow">03 / VIDEO PLANNER</p><h2>Plan your video</h2></div><span class="pill muted">AI connection pending</span></div>
+<label for="videoIdea">Video concept</label><textarea id="videoIdea" rows="4" placeholder="A 30-second animated story about an ant preparing for rain..."></textarea>
+<label for="videoFormat">Format</label><select id="videoFormat"><option>Vertical short video (9:16)</option><option>YouTube video (16:9)</option><option>Square post (1:1)</option></select>
+<button class="primary" id="makeVideoPlan">Create video plan</button><div id="videoOutput" class="output empty">Your video plan will appear here.</div>
+</section>
+<section id="voice" class="panel">
+<div class="panel-head"><div><p class="eyebrow">04 / VOICEOVER</p><h2>Prepare narration</h2></div><span class="pill muted">AI connection pending</span></div>
+<label for="voiceText">Narration text</label><textarea id="voiceText" rows="4" placeholder="Paste the narration you want spoken..."></textarea>
+<label for="voiceLanguage">Language</label><select id="voiceLanguage"><option>Hindi</option><option>English</option><option>Hinglish</option></select>
+<button class="primary" id="makeVoiceScript">Prepare voice script</button><div id="voiceOutput" class="output empty">Your voiceover script will appear here.</div>
+</section>
+<section class="notice"><b>About AI generation</b><p>This starter version creates story breakdowns and prompts in your browser. Actual AI image, video and audio generation requires a provider account, private API credentials and may have usage charges. No API keys are included in this project.</p></section>
+</main>
+<footer>AI Creator Studio · Starter version</footer>
+<script src="/app.js"></script>
+</body></html>
